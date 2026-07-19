@@ -1,4 +1,4 @@
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->whoami 
+<span id="a">brunoseabra@gmail.com</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->whoami 
 jasoneckert
 <span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->finger jasoneckert 
 Login: jasoneckert <span class="tab"></span> <span class="tab"></span> <span class="stab"></span> Name: Jason Eckert
