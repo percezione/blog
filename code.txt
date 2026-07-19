@@ -1,28 +1,28 @@
-<span id="a">brunoseabra@gmail.com</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->whoami 
-jasoneckert
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->finger jasoneckert 
-Login: jasoneckert <span class="tab"></span> <span class="tab"></span> <span class="stab"></span> Name: Jason Eckert
-Directory: /home/jasoneckert <span class="tab"></span> Shell: /bin/bash
-On since Thu Jan 1 00:01 (EST) on ttyS0 (9600 baud)
+<span id="a">percezione@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->whoami 
+brunoseabra
+<span id="a">percezione@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->finger brunoseabra 
+Login: brunoseabra <span class="tab"></span> <span class="tab"></span> <span class="stab"></span> Name: Bruno Seabra
+Directory: /home/bruno <span class="tab"></span> Shell: /bin/bash
+On since Thu Oct 22 00:01 (EST) on ttyS0 (9600 baud)
 No mail.
 Plan:
-Aside from being 98% chimp, I do stuff @ triOS College in Canada, write textbooks for various publishers, contribute to cool dev projects, build private clouds (and keep them running), collect vintage computers, and restore classic arcade machines.<br/>
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->ls -l <!-- kjsdfhkjdhsfkjdshfkj -->
+Aside from being 98% chimp, I do stuff @ DETRAN in Pernambuco, Brazil, leading an amazing team, contribute to cool dev projects, build private clouds (and keep them running), collect vintage computers, and spend long nights in front of the computer.<br/>
+<span id="a">percezione@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->ls -l <!-- kjsdfhkjdhsfkjdshfkj -->
 total 16
--rwxrwxr-x 1 jasoneckert jasoneckert  743 Jan  1  1970 socialmedialinks.sh
--rw-rw-r-- 1 jasoneckert jasoneckert  279 Jan  1  1970 poem.txt
--rw-rw-r-- 1 jasoneckert jasoneckert  144 Jan  1  1970 reallylongbiography.txt
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->./socialmedialinks.sh 
-<a href="https://www.linkedin.com/in/jason-w-eckert-b1775510/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-<a href="https://twitter.com/the_unix_guru" target="_blank" rel="noopener noreferrer">Twitter</a>  
-<a href="https://www.youtube.com/user/jasonec512" target="_blank" rel="noopener noreferrer">YouTube</a>
-<a href="https://github.com/jasoneckert" target="_blank" rel="noopener noreferrer">GitHub</a>
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->cat poem.txt
+-rwxrwxr-x 1 bruno bruno  743 Oct  22  1984 socialmedialinks.sh
+-rw-rw-r-- 1 bruno bruno  279 Oct  22  1984 poem.txt
+-rw-rw-r-- 1 bruno bruno  144 Oct  22  1984 reallylongbiography.txt
+<span id="a">brunoseabra@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->./socialmedialinks.sh 
+<a href="https://www.linkedin.com/in/brunoseabra/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+<a href="https://twitter.com/percezione" target="_blank" rel="noopener noreferrer">Twitter</a>  
+<a href="https://www.youtube.com/user/brunoseabra" target="_blank" rel="noopener noreferrer">YouTube</a>
+<a href="https://github.com/percezione" target="_blank" rel="noopener noreferrer">GitHub</a>
+<span id="a">brunoseabra@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->cat poem.txt
 Roses are red,
 Violets are blue,
 git reset --hard
 When Ctrl+z won't do
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->grep -i email reallylongbiography.txt  
-Feel free to send me an <span id="k">email</span> any time at jason.eckert@trios.com
+<span id="a">percezione@github.io</span>:<span id="b">~</span><span id="c">$</span> <!-- _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ -->grep -i email reallylongbiography.txt  
+Feel free to send me an <span id="k">email</span> any time at brunoseabra@gmail.com
 
-<span id="a">jasoneckert@github.io</span>:<span id="b">~</span><span id="c">$</span>
+<span id="a">brunoseabra@github.io</span>:<span id="b">~</span><span id="c">$</span>
